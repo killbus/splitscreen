@@ -47,7 +47,7 @@ a gamepad mod (such [Midnight Controls](https://modrinth.com/mod/midnightcontrol
 ## Other mod features
 * Username is displayed in the upper-left corner of the main menu (so you can tell who's who)
 
-## One instance per monitor (Minecraft 26.3)
+## One instance per monitor (Minecraft 26.4)
 
 Use `BORDERLESS_FULLSCREEN` for a full-monitor view without native fullscreen. It uses the same ordinary,
 undecorated SDL window path as the split-screen layouts, rather than requesting SDL fullscreen.

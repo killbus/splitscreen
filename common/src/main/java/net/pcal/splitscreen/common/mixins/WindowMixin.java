@@ -93,8 +93,12 @@ public abstract class WindowMixin implements MinecraftWindow {
     // ======================================================================
     // Mixins
 
+    /**
+     * 26.4 added a trailing int, used by the constructor for the maximum
+     * window size.
+     */
     @Inject(method = "<init>", at = @At(value = "TAIL"), remap = false)
-    private void Window(WindowEventHandler eventHandler, DisplayData displayData, String fullscreenVideoModeString, boolean exclusiveFullscreen, String title, MonitorManager monitorManager, final GpuBackend backend, CallbackInfo ci) {
+    private void Window(WindowEventHandler eventHandler, DisplayData displayData, String fullscreenVideoModeString, boolean exclusiveFullscreen, String title, MonitorManager monitorManager, final GpuBackend backend, final int maxWindowSize, CallbackInfo ci) {
         mod().onWindowCreate(this);
     }
 
